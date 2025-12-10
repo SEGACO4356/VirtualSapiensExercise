@@ -1,0 +1,17 @@
+{
+  "name": "virtual-sapiens-client",
+  "version": "1.0.0",
+  "description": "TypeScript client for Virtual Sapiens Summary API",
+  "main": "dist/summaryClient.js",
+  "types": "dist/summaryClient.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "keywords": ["typescript", "api-client", "fastapi"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.2"
+  }
+}
